@@ -24,7 +24,7 @@ resource "aws_subnet" "custom_subnet" {
   cidr_block        = var.subnet_cidr
   availability_zone = var.availability_zone
   tags = {
-    Name = "Dev-Subnet"
+    Name = "Dev-Priv-Subnet"
   }
 } 
 
